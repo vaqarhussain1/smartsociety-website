@@ -23,23 +23,16 @@ export interface BrochureCTA {
 // Main navigation links — rendered in StickyNav header
 export const mainNav: NavLink[] = [
   { label: 'Features', href: '/features' },
-  { label: 'Pricing', href: '/pricing' },
-  { label: 'How It Works', href: '/how-it-works' },
-  { label: 'White Label', href: '/white-label' },
-  { label: 'Security', href: '/security' },
+  { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
 ]
 
-// CTA buttons in header — primary and secondary
+// CTA buttons in header — primary only
 export const ctaButtons: NavCTA[] = [
   {
     label: 'Book a Demo',
-    href: '/contact?type=demo',
+    href: '/contact',
     variant: 'primary',
-  },
-  {
-    label: 'White Label Enquiry',
-    href: '/contact?type=whitelabel',
-    variant: 'secondary',
   },
 ]
 
@@ -49,27 +42,14 @@ export const footerNav: FooterSection[] = [
     title: 'Platform',
     links: [
       { label: 'Features', href: '/features' },
-      { label: 'Pricing', href: '/pricing' },
-      { label: 'How It Works', href: '/how-it-works' },
-      { label: 'ROI Calculator', href: '/pricing#roi' },
-      { label: 'Marketplace', href: '/marketplace' },
-    ],
-  },
-  {
-    title: 'Solutions',
-    links: [
-      { label: 'Housing Societies', href: '/solutions' },
-      { label: 'White Label', href: '/white-label' },
-      { label: 'Data Security', href: '/security' },
-      { label: 'Why SmartSociety', href: '/why-us' },
+      { label: 'Contact Us', href: '/contact' },
     ],
   },
   {
     title: 'Company',
     links: [
-      { label: 'About Webcom', href: '/webcom' },
-      { label: 'Contact Us', href: '/contact' },
-      { label: 'Download Brochure', href: '/brochure.pdf' },
+      { label: 'About Webcom', href: '/about' },
+      { label: 'Webcom Technologies', href: 'https://webcom.pk', },
     ],
   },
 ]

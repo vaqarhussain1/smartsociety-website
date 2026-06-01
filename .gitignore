@@ -44,3 +44,5 @@ next-env.d.ts
 # playwright output
 playwright-report/
 test-results/
+
+.vercel
